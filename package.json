@@ -3,22 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "description": "ReadMe's shared GitHub organization documents",
-  "engines": {
-    "node": "^18"
-  },
-  "scripts": {
-    "test": "alex . .github && prettier -c ."
-  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/readmeio/.github.git"
   },
   "author": "ReadMe",
-  "license": "ISC",
-  "prettier": "@readme/eslint-config/prettier",
-  "devDependencies": {
-    "@readme/eslint-config": "^10.5.2",
-    "alex": "^11.0.1",
-    "prettier": "^2.8.7"
-  }
+  "license": "ISC"
 }
